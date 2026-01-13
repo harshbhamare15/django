@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summary | SHREYHARSH</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;500;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --bg: #050505; --accent: #00f2ff; --card: #0f0f0f; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
+        body { background-color: var(--bg); color: #fff; display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 20px; }
+        
+        .summary-card {
+            width: 100%; max-width: 500px; background: var(--card);
+            border: 1px solid #1a1a1a; border-radius: 12px; padding: 40px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+        }
+
+        .header { margin-bottom: 30px; border-bottom: 1px solid #222; padding-bottom: 20px; }
+        .header h2 { font-size: 1.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; color: var(--accent); }
+
+        .data-row { margin-bottom: 25px; }
+        .label { font-size: 0.7rem; color: #555; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 5px; display: block; }
+        .value { font-size: 1.1rem; color: #ddd; font-weight: 400; }
+
+        .message-box { background: rgba(255,255,255,0.02); padding: 15px; border-radius: 8px; border-left: 2px solid var(--accent); }
+
+        .btn-group { display: flex; gap: 15px; margin-top: 30px; }
+        .btn { flex: 1; text-align: center; padding: 12px; border-radius: 4px; text-decoration: none; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; transition: 0.3s; }
+        .btn-confirm { background: var(--accent); color: #000; }
+        .btn-edit { border: 1px solid #333; color: #666; }
+        .btn:hover { filter: brightness(1.2); transform: translateY(-2px); }
+
+    </style>
+</head>
+<body>
+
+    <div class="summary-card">
+        <div class="header">
+            <h2>Transmission <br> Summary</h2>
+        </div>
+
+        <div class="data-row">
+            <span class="label">Identity</span>
+            <div class="value">{{ name }}</div>
+        </div>
+
+        <div class="data-row">
+            <span class="label">Digital Mail</span>
+            <div class="value">{{ email }}</div>
+        </div>
+
+        <div class="data-row">
+            <span class="label">Your Concept</span>
+            <div class="message-box">
+                <div class="value">{{ message }}</div>
+            </div>
+        </div>
+
+        <div class="btn-group">
+            <a href="/result" class="btn btn-confirm">Confirm & Send</a>
+            <a href="/contact" class="btn btn-edit">Edit Pulse</a>
+        </div>
+    </div>
+
+</body>
+</html>

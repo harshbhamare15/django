@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | SHREYHARSH</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;500;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
+        body { background-color: #050505; color: #fff; display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 20px; }
+        
+        .wrapper { 
+            width: 100%; max-width: 900px; display: flex; 
+            background: #0f0f0f; border: 1px solid #1a1a1a; 
+            border-radius: 8px; overflow: hidden; box-shadow: 0 40px 100px rgba(0,0,0,0.8);
+        }
+
+        .info-bar { 
+            background: #111; padding: 60px 40px; flex: 0.4; 
+            border-right: 1px solid #1a1a1a; display: flex; 
+            flex-direction: column; justify-content: space-between; 
+        }
+
+        .info-bar h3 { font-size: 2.5rem; font-weight: 800; line-height: 1; text-transform: uppercase; color: #333; }
+        
+        .form-container { flex: 0.6; padding: 60px; }
+        
+        .input-box { position: relative; margin-bottom: 40px; }
+        .input-box input, .input-box textarea { 
+            width: 100%; background: transparent; border: none; 
+            border-bottom: 1px solid #333; padding: 10px 0; 
+            color: #fff; font-size: 1.1rem; outline: none; transition: 0.4s; 
+        }
+
+        .input-box label { 
+            position: absolute; left: 0; top: 10px; color: #666; 
+            pointer-events: none; transition: 0.4s; text-transform: uppercase; 
+            letter-spacing: 2px; font-size: 0.75rem; 
+        }
+
+        .input-box input:focus ~ label, .input-box input:valid ~ label,
+        .input-box textarea:focus ~ label, .input-box textarea:valid ~ label { 
+            top: -15px; color: #00f2ff; font-size: 0.7rem; 
+        }
+
+        .input-box input:focus, .input-box textarea:focus { border-bottom: 1px solid #00f2ff; }
+
+        .submit-btn { 
+            background: transparent; color: #fff; border: 1px solid #fff; 
+            padding: 15px 40px; font-size: 0.9rem; font-weight: 600; 
+            text-transform: uppercase; letter-spacing: 2px; cursor: pointer; transition: 0.4s; 
+        }
+
+        .submit-btn:hover { background: #fff; color: #000; transform: translateY(-3px); }
+
+        .back-link { display: block; margin-top: 20px; color: #444; text-decoration: none; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; }
+        .back-link:hover { color: #00f2ff; }
+
+        @media (max-width: 768px) { .wrapper { flex-direction: column; } .info-bar { padding: 30px; } .form-container { padding: 30px; } }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="info-bar">
+            <h3>SAY <br> HELLO.</h3>
+            <div>
+                <p style="color: #00f2ff; font-weight: bold;">SHREYHARSH</p>
+                <p style="font-size: 0.8rem; color: #444;">VINCI DEL PIERO HQ</p>
+            </div>
+        </div>
+
+        <div class="form-container">
+            <form action="/result" method="POST">
+                <div class="input-box">
+                    <input type="text" name="name" required>
+                    <label>Identity</label>
+                </div>
+                
+                <div class="input-box">
+                    <input type="email" name="email" required>
+                    <label>Digital Mail</label>
+                </div>
+
+                <div class="input-box">
+                    <textarea name="message" rows="3" required></textarea>
+                    <label>Your Concept</label>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Pulse</button>
+                <a href="/" class="back-link">← Cancel and retreat</a>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
